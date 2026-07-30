@@ -43,4 +43,4 @@ See [docs/setup.md](docs/setup.md) for the full local setup, and
 
 ## License
 
-Educational use. Fork freely. Keep coding everyday
+Educational use. Fork freely. Keep working only today
