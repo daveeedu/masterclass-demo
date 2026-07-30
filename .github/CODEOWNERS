@@ -1,0 +1,8 @@
+# Default owner for everything
+*                       @daveeedu
+
+# Docs specifically owned by the facilitator for quality control
+/docs/                  @daveeedu
+
+# Starter app code — open for all participants, no required owner beyond default
+/src/
