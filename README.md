@@ -1,4 +1,4 @@
-# TCLA Git & GitHub Masterclass — Workshop Repository
+# Git & GitHub Masterclass — Workshop Repository
 
 This repository is the shared, hands-on companion to Tech4Dev's TCLA Masterclass:
 **"Solving Complex Merge Conflicts and Managing Branches Safely with Git and GitHub"**
@@ -19,7 +19,7 @@ This repository is the shared, hands-on companion to Tech4Dev's TCLA Masterclass
 ## Quick Start
 
 \`\`\`bash
-git clone https://github.com/tech4dev-tcla/git-masterclass-workshop.git
+git clone https://github.com/daveeedu/masterclass-demo.git
 cd git-masterclass-workshop
 \`\`\`
 
